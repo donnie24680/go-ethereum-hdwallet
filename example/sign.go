@@ -5,10 +5,9 @@ import (
 	"math/big"
 
 	"github.com/davecgh/go-spew/spew"
-	"github.com/donnie/go-ethereum-hdwallet"
+	"github.com/donnie24680/go-ethereum-hdwallet"
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/core/types"
-	hdwallet "github.com/miguelmota/go-ethereum-hdwallet"
 )
 
 func main() {

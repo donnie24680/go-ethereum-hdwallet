@@ -1,4 +1,4 @@
-module github.com/donnie/go-ethereum-hdwallet
+module github.com/donnie24680/go-ethereum-hdwallet
 
 go 1.24.0
 
